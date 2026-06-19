@@ -1,0 +1,6 @@
+{
+  "name": "Philippine History Socratic Tutor",
+  "description": "An educational full-stack application that teaches Philippine history through the Socratic method of questioning, helping high school and college students develop deep critical understanding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
